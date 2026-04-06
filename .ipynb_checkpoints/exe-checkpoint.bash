@@ -1,0 +1,3 @@
+python Create_maps.py
+python calculate_cls.py
+python cosmic_birefringence_dust_CAR_iterative6_cls_l.py

@@ -1,0 +1,6 @@
+*.fits
+*.npy
+*.h5
+*.pkl
+__pycache__/
+*.pyc
